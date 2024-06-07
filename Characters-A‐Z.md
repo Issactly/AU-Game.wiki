@@ -16,11 +16,12 @@
 ### B
 
 ### C
+[Cerine](https://github.com/Issactly/Godot-Drafts/wiki/Cerine)
 
 ### D
 
 ### E
-[Eudico](https://github.com/Issactly/Godot-Drafts/wiki/Eudico)
+[Eudico](https://github.com/Issactly/Godot-Drafts/wiki/Eudico) [Evan](https://github.com/Issactly/Godot-Drafts/wiki/Evan)
 
 ### F
 
@@ -34,12 +35,12 @@
 [Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey)
 
 ### K
-[Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri)
+[Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri) [Kaiden](https://github.com/Issactly/Godot-Drafts/wiki/Kaiden)
 
 ### L
 
 ### M
-[Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari)
+[Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari) [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
 
 ### N
 
@@ -51,6 +52,7 @@
 ### Q
 
 ### R
+[Reina](https://github.com/Issactly/Godot-Drafts/wiki/Reina)
 
 ### S
 
