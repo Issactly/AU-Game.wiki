@@ -1,58 +1,65 @@
 Characters (_incase this list is long, each section will begin with # following a space and its letter. You can use ctrl + F to search quickly_)
 
 
-[A](#Z)     
+[A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J)
+
+[K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [T](#T)
+
+[U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z)
+
+***
 
 
 
-# A
 
-# B
+### A
 
-# C
+### B
 
-# D
+### C
 
-# E
+### D
 
-# F
+### E
 
-# G
+### F
 
-# H
+### G
 
-# I
+### H
 
-# J
+### I
 
-# K
+### J
 
-# L
+### K
 
-# M
+### L
 
-# N
+### M
 
-# O
+### N
 
-# P
+### O
 
-# Q
+### P
 
-# R
+### Q
 
-# S
+### R
 
-# T
+### S
 
-# U
+### T
 
-# V
+### U
 
-# W
+### V
 
-# X
+### W
 
-# Y
+### X
 
-# Z
+### Y
+
+### Z
