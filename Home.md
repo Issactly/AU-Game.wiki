@@ -1,5 +1,3 @@
-Welcome to the Godot-Drafts wiki! A place where I will most likely poorly explain whats going on and throw in random quotes that explain things better than I do.
+Welcome to the Godot-Drafts wiki! Currently being used to hold information we've gathered from tutorials and personal trials.
 
-(This is really just a reminder for me so I can look back anytime here and refresh information)
-
-
+In the future, this will hold information about the game and give players easy access to everything they may want to know.
