@@ -1,5 +1,6 @@
-Characters (_incase this list is long, each section will begin with # following a space and its letter. You can use ctrl + F to search quickly_)
+Characters
 
+**A-Z**
 
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J)
 
