@@ -1,84 +1,58 @@
 Characters (_incase this list is long, each section will begin with # following a space and its letter. You can use ctrl + F to search quickly_)
 
 
-[Z](#section_name)
-          section_title<a name="section_name"></a>    
+[A](#A)     
 
 
 
-_# A_
+#A
 
+#B
 
-_# B_
+#C
 
+#D
 
-_# C_
+#E
 
+#F
 
-_# D_
+#G
 
+#H
 
-_# E_
+#I
 
+#J
 
-_# F_
+#K
 
+#L
 
-_# G_
+#M
 
+#N
 
-_# H_
+#O
 
+#P
 
-_# I_
+#Q
 
+#R
 
-_# J_
+#S
 
+#T
 
-_# K_
+#U
 
+#V
 
-_# L_
+#W
 
+#X
 
-_# M_
+#Y
 
-
-_# N_
-
-
-_# O_
-
-
-_# P_
-
-
-_# Q_
-
-
-_# R_
-
-
-_# S_
-
-
-_# T_
-
-
-_# U_
-
-
-_# V_
-
-
-_# W_
-
-
-_# X_
-
-
-_# Y_
-
-
-_# Z_
+#Z
