@@ -34,10 +34,12 @@
 [Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey)
 
 ### K
+[Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri)
 
 ### L
 
 ### M
+[Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari)
 
 ### N
 
