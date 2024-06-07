@@ -10,6 +10,7 @@
 
 
 ### A
+[Arthur W.](https://github.com/Issactly/Godot-Drafts/wiki/Arthur-W.)
 
 ### B
 
