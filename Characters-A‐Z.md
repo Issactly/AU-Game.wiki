@@ -19,6 +19,7 @@
 ### D
 
 ### E
+[Eudico](https://github.com/Issactly/Godot-Drafts/wiki/Eudico)
 
 ### F
 
