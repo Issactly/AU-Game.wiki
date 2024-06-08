@@ -2,7 +2,7 @@
 
 ### Naming
 
-Each universe is named/titled using a 4 digit alphanumeric system, 26 000 possible combinations.
+Each universe is named using a 4 digit alphanumeric system, 26 000 possible combinations.
 
 examples:
 * A123
