@@ -4,13 +4,13 @@
 
 Each universe is named/titled using a 4 digit alphanumeric system, 26 000 possible combinations.
 
-examples
-A123
-B456
-C789
-D012
-E345
-F678
+examples:
+* A123
+* B456
+* C789
+* D012
+* E345
+* F678
 
 lets use Kerri for example
 
