@@ -1,3 +1,5 @@
+[Home](https://github.com/Issactly/AU-Game/wiki) | [Characters](https://github.com/Issactly/AU-Game/wiki/Characters) | [Cooking](https://github.com/Issactly/AU-Game/wiki/Cooking)
+
 ###### Just throwing ideas nothing solid
 
 * Naming
