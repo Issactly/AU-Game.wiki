@@ -10,6 +10,7 @@
 
 
 ### A
+* [Akashi Mioda](https://github.com/Issactly/Godot-Drafts/wiki/Akashi-Mioda)
 * [Amanda](https://github.com/Issactly/Godot-Drafts/wiki/Amanda)
 * [Arthur W.](https://github.com/Issactly/Godot-Drafts/wiki/Arthur-W.)
 
@@ -46,9 +47,10 @@
 
 ### M
 * [Mac](https://github.com/Issactly/Godot-Drafts/wiki/Mac)
-* [Mech](https://github.com/Issactly/Godot-Drafts/wiki/Mech)
-* [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
 * [Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari)
+* [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
+* [Mech](https://github.com/Issactly/Godot-Drafts/wiki/Mech)
+* [Mikoto Mioda](https://github.com/Issactly/Godot-Drafts/wiki/Mikoto-Mioda)
 
 ### N
 * [Noah](https://github.com/Issactly/Godot-Drafts/wiki/Noah)
