@@ -1,1 +1,1 @@
-hello world
+[Home](https://github.com/Issactly/Godot-Drafts/wiki)
