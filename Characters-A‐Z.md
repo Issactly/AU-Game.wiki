@@ -26,13 +26,14 @@
 ### F
 
 ### G
+[Grognax](https://github.com/Issactly/Godot-Drafts/wiki/Grognax)
 
 ### H
 
 ### I
 
 ### J
-[Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey)
+[Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey) [Jasiel](https://github.com/Issactly/Godot-Drafts/wiki/Jasiel)
 
 ### K
 [Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri) [Kaiden](https://github.com/Issactly/Godot-Drafts/wiki/Kaiden)
@@ -40,9 +41,10 @@
 ### L
 
 ### M
-[Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari) [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
+[Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari) [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu) [Mac](https://github.com/Issactly/Godot-Drafts/wiki/Mac) [Mech](https://github.com/Issactly/Godot-Drafts/wiki/Mech)
 
 ### N
+[Noah](https://github.com/Issactly/Godot-Drafts/wiki/Noah)
 
 ### O
 
