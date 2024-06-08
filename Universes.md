@@ -1,5 +1,9 @@
 ###### Just throwing ideas nothing solid
 
+* Naming
+   * List
+> use blockquote to explain alternates of em
+
 ### Naming
 
 Each universe is named using a 4 digit alphanumeric system, 26 000 possible combinations.
