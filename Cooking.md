@@ -1,5 +1,5 @@
 ## This page is incomplete! Take things here with a grain of salt
-###### Please alphabetize later
+
 * [Ingredients](#Ingredient)
    * [Secondary Ingredients](#Secondary-Ingredients)
 * [Recipes](#Recipes)
@@ -11,51 +11,55 @@
 ### Ingredients
 Ingredient | Has to be prepared
 --------- | ------------
-Egg | Yes
-Water | No
-Milk | No
-Wildberries | No
-Cacao | Yes
-Wheat | Yes
 Bacon | Yes
-Sausage |Yes
-Flour | Yes
-Fish | Yes
-Chicken | Yes
-Tomato | No
-Lettuce | No
-Spinach | No
 Cabbage | No
+Cacao | Yes
 Carrots | No
-Potatoes | Yes
-Onions | No
+Chicken | Yes
+Egg | Yes
+Fish | Yes
+Flour | Yes
+Lettuce | No
+Milk | No
 Oats | No
+Onions | No
+Potatoes | Yes
+Sausage | Yes
+Spinach | No
+Tomato | No
+Water | No
+Wheat | Yes
+Wildberries | No
+
+
 
 ### Secondary Ingredients
 Ingredient | Has to be prepared | Made With
 :---: | :---: | :---:
+Bread | No | Wheat
+Butter | Yes | Milk
 Cheese | No | Milk
 Chocolate | No | Cacao, Sugar, Milk
-Bread | No | Wheat
-Yogurt | No | Milk
 Granola | No | Oats
-Butter | Yes | Milk
 Jam | Yes | Wildberries, Water
-Sugar | Yes | Honey , Water
 Meat Stock | Yes | Meat, Water
+Sugar | Yes | Honey , Water
 Vegetable Stock | No | Vegetable, Water
+Yogurt | No | Milk
+
+###### Please alphabetize later
 
 ### Recipes
 Dish | Ingredients
 ---- | ----
-Yogurt and Granola | Yogurt, Granola
+Army Stew | Potato, Meat Stock, Onion, Carrot
+Cookies | Flour, Milk, Sugar
+Cream stew | Carrot, Potato, Chicken, Milk
 Oatmeal | Oats, Water/Milk
 Sandwich | Bread, Meat/Cheese/Egg
-Cookies | Flour, Milk, Sugar
-Tomato Soup | Tomato, Milk
-Cream stew | Carrot, Potato, Chicken, Milk
-Army Stew | Potato, Meat Stock, Onion, Carrot
 Toast | Bread, Butter
+Tomato Soup | Tomato, Milk
+Yogurt and Granola | Yogurt, Granola
 
 
 ### Snacks
@@ -65,10 +69,10 @@ Toast | Bread, Butter
 > Regular meals spiced up with some extra ingredients
 Dish | Ingredients
 ---- | ----
-Sweet Oatmeal | Oatmeal, Honey, Wildberries
-Savoury Oatmeal | Oatmeal, Egg, Sausage
 Chocolate Chip Cookies | Flour, Milk, Sugar, Chocolate
 Hearty Army Stew | Potato, Meat Stock, Butter, Meat
+Savoury Oatmeal | Oatmeal, Egg, Sausage
+Sweet Oatmeal | Oatmeal, Honey, Wildberries
 
 
 ### Gourmet Snacks
