@@ -1,4 +1,4 @@
-[Home](https://github.com/Issactly/Godot-Drafts/wiki)
+[Home](https://github.com/Issactly/Godot-Drafts/wiki) | [Universes](https://github.com/Issactly/AU-Game/wiki/Universes) | [Cooking](https://github.com/Issactly/AU-Game/wiki/Cooking)
 
 **A-Z**
 
