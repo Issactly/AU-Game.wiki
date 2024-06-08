@@ -67,6 +67,7 @@ Yogurt and Granola | Yogurt, Granola
 
 ### Gourmet Meals
 > Regular meals spiced up with some extra ingredients
+
 Dish | Ingredients
 ---- | ----
 Chocolate Chip Cookies | Flour, Milk, Sugar, Chocolate
