@@ -86,4 +86,4 @@ Jam Toast | Bread, Jam
 ### Food Buffs
 >  Characters react differently to different foods. Some basic foods can give minor buffs while gourmet gives guaranteed major buffs
 
-[Go to TOP](#this-page-is-incomplete-take-things-here-with-a-grain-of-salt-⁂)
+[Go to TOP](#this-page-is-incomplete-take-things-here-with-a-grain-of-salt-)
