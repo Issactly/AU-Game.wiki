@@ -1,3 +1,4 @@
+[Home](https://github.com/Issactly/AU-Game/wiki) | [Characters](https://github.com/Issactly/AU-Game/wiki/Characters-A‐Z) | [Universes](https://github.com/Issactly/AU-Game/wiki/Universes)
 ## This page is incomplete! Take things here with a grain of salt
 
 * [Ingredients](#Ingredient)
@@ -83,3 +84,5 @@ Jam Toast | Bread, Jam
 
 ### Food Buffs
 >  Characters react differently to different foods. Some basic foods can give minor buffs while gourmet gives guaranteed major buffs
+
+Go to [TOP](#This)
