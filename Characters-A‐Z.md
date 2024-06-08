@@ -10,8 +10,8 @@
 
 
 ### A
-* [Arthur W.](https://github.com/Issactly/Godot-Drafts/wiki/Arthur-W.)
 * [Amanda](https://github.com/Issactly/Godot-Drafts/wiki/Amanda)
+* [Arthur W.](https://github.com/Issactly/Godot-Drafts/wiki/Arthur-W.)
 
 ### B
 
@@ -34,20 +34,21 @@
 ### I
 
 ### J
-* [Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey)
+
 * [Jasiel](https://github.com/Issactly/Godot-Drafts/wiki/Jasiel)
+* [Jeffrey](https://github.com/Issactly/Godot-Drafts/wiki/Jeffrey)
 
 ### K
-* [Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri)
 * [Kaiden](https://github.com/Issactly/Godot-Drafts/wiki/Kaiden)
+* [Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri)
 
 ### L
 
 ### M
-* [Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari)
-* [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
 * [Mac](https://github.com/Issactly/Godot-Drafts/wiki/Mac)
 * [Mech](https://github.com/Issactly/Godot-Drafts/wiki/Mech)
+* [Mathieu](https://github.com/Issactly/Godot-Drafts/wiki/Mathieu)
+* [Mari](https://github.com/Issactly/Godot-Drafts/wiki/Mari)
 
 ### N
 * [Noah](https://github.com/Issactly/Godot-Drafts/wiki/Noah)
