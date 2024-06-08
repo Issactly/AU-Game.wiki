@@ -1,12 +1,12 @@
 ## This page is incomplete! Take things here with a grain of salt
 ###### Please alphabetize later
-* [Ingredients](###Ingredient)
-   * [Secondary Ingredients](###Secondary-Ingredients)
-* [Recipes](###Recipes)
-   * [Snacks](###Snacks)
-   * [Gourmet Meals](###Gourmet-Meals)
-   * [Gourmet Snacks](###Gourmet-Snacks)
-* [Food Buffs](###Food-Buffs)
+* [Ingredients](#Ingredient)
+   * [Secondary Ingredients](#Secondary-Ingredients)
+* [Recipes](#Recipes)
+   * [Snacks](#Snacks)
+   * [Gourmet Meals](#Gourmet-Meals)
+   * [Gourmet Snacks](#Gourmet-Snacks)
+* [Food Buffs](#Food-Buffs)
 
 ### Ingredients
 Ingredient | Has to be prepared
