@@ -47,7 +47,6 @@ Sugar | Yes | Honey , Water
 Vegetable Stock | No | Vegetable, Water
 Yogurt | No | Milk
 
-###### Please alphabetize later
 
 ### Recipes
 Dish | Ingredients
