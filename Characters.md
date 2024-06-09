@@ -73,6 +73,7 @@
 ### U
 
 ### V
+* [Vuran](https://github.com/Issactly/AU-Game/wiki/Vuran)
 
 ### W
 
