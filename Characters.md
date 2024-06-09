@@ -42,6 +42,7 @@
 ### K
 * [Kaiden](https://github.com/Issactly/Godot-Drafts/wiki/Kaiden)
 * [Kerri](https://github.com/Issactly/Godot-Drafts/wiki/Kerri)
+* [Kerri (P!)](https://github.com/Issactly/AU-Game/wiki/Kerri-(P!))
 
 ### L
 
