@@ -1,3 +1,3 @@
-[Home](https://github.com/Issactly/Godot-Drafts/wiki) | [Characters](https://github.com/Issactly/Godot-Drafts/wiki/Characters-A‐Z) | [Cooking](https://github.com/Issactly/Godot-Drafts/wiki/Cooking)
+[Home](https://github.com/Issactly/AU-Game/wiki) | [Characters](https://github.com/Issactly/AU-Game/wiki/Characters-A‐Z) | [Cooking](https://github.com/Issactly/AU-Game/wiki/Cooking)
 -----
 > "Character quote"
