@@ -21,6 +21,7 @@
 * [Cerine](https://github.com/Issactly/Godot-Drafts/wiki/Cerine)
 
 ### D
+* [Dipper](https://github.com/Issactly/AU-Game/wiki/Dipper)
 
 ### E
 * [Eudico](https://github.com/Issactly/Godot-Drafts/wiki/Eudico)
