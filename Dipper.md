@@ -8,4 +8,4 @@
 * Dipper has a 2-frame walk cycle and coloured-coded directional frames in cyan, red and purple
 
 ### Gallery
-![picture alt](https://cdn.discordapp.com/attachments/1066473158774886431/1249934551355232367/Dipper-Image.png?ex=66691bc3&is=6667ca43&hm=35d6e0b50a6da5eb25cc34994ce2b1df0fedd5b83133a269935368a8bcaf1293&)
+![picture alt](https://github.com/Issactly/AU-Game/blob/main/Au%20Game/Art/Dipper-Sheet.png)
